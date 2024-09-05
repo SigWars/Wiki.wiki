@@ -4,7 +4,7 @@
 [Home](https://github.com/SigWars/Wiki/wiki)\
 [Checklist Economia](https://github.com/SigWars/Wiki/wiki/Checklist-Economia)
 
-## Links Iportantes
+## Links Importantes
 - [Economia Explicada](https://github.com/SigWars/DayzXboxConfigTutorial)
 
 ## pasta mpmission\nomedamissão\db\
@@ -26,11 +26,15 @@ Arquivos:
  - **economy.xml**\
  <font color="red">Não precisa de verificação.</font>
 
+***
+
  - **events.xml**\
 	 <font color="green">Precisa verificar os eventos ativos, desativar os eventos que não serão usados e ativar somente os que serão usados.</font>
 	 
 	 
 	**Obs:** Este arquivo tem ligação direta com arquivo **cfgeventspawns.xml** sendo ele o responsável pelas posições onde estes eventos possivelmente irão spawnar. é importante lembrar que este arquivo tem seus próprios parâmetros, para isso segue o link [Economia Explicada](https://github.com/SigWars/DayzXboxConfigTutorial)
+
+***
 
  - **globals.xml**\
 **Referencia**: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Central_Economy_Configuration) 
@@ -40,8 +44,12 @@ Arquivos:
 |--------------------------|-------------|-------------|-------------|
 | globals.xml| [Link](https://github.com/SigWars/Wiki/blob/main/db/globals_vanillaplus.xml)     	 | [Link](https://github.com/SigWars/Wiki/blob/main/db/global_fullmods.xml)		   | [Link](https://community.bistudio.com/wiki/DayZ:Central_Economy_Configuration)|
 
+***
+
  - **messages.xml**\
  <font color="red">Não precisa de verificação.</font>
+
+***
 
  - **types.xml**
  - [ ] <font color="green">Configurar spawn de loots, quantidades, lifetime, min, max e count conforme a economia do servidor, lembrando que o parametro count é importante para continuar respawnando os itens.</font>
@@ -60,15 +68,21 @@ Arquivos:
 	Arquivo responsável pelas zonas toxicas do servidor.
 	<font color="green">Verificar Raio e localização.</font>
 
+***
+
  - **cfgeconomycore.xml**\
 	**Referencia**: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Central_Economy_Configuration)\
 	Arquivo responsável pela organização de pastas da missão e outras configurações.\
 	<font color="green">Precisa ser configurado para cada servidor, principalmente servidores modados.</font>
 
+***
+
  - **cfgeventgroups.xml**\
 	**Referencia**: Bohemia não documentou "Tem que adivinhar"\
 	Arquivo responsável pelo grupo de objetos que spawnam nos eventos como Train Crash, Comboios, Car crash etc, as posições são baseadas na posição do evento.
 	<font color="red">Não precisa de verificação a menos que seja criado um evento customizado.</font>
+
+***
 		
  - **cfggameplay.json**\
 	**Referencia**: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Gameplay_Settings)
@@ -79,22 +93,28 @@ Arquivos:
 |--------------------------|-------------|-------------|-------------|
 | cfggameplay.json| [Link](https://github.com/SigWars/Wiki/blob/main/cfggameplay_plus.json)     	 | [Link](https://github.com/SigWars/Wiki/blob/main/cfggameplay_fullmod.json)		   | [Link](https://community.bistudio.com/wiki/DayZ:Gameplay_Settings)|
 
-
+***
  - **cfgspawnabletypes.xml**\
 	**Referencia**: Bohemia não documentou "Tem que adivinhar"\
 	Arquivo responsável pelos items que vem atachados nos items da type.xml assim que spawnam\
 	<font color="green">Conferir e ajustar conforme a economia de cada servidor.</font>
+
+***
 
  - **cfgrandompresets.xml**\
 	**Referencia**: Bohemia não documentou "Tem que adivinhar"\
 	Arquivo responsável por presset's de loots que podem ser usados na cfgspawnabletypes.xml para definir um bloco de itens que será spawnado dentro de algum item Ex: se vc colocar um dos pressets definidos na cfgrandompresets.xml em um item da cfgspawnabletypes.xml como por exemplo em um zumbi, este zumbi tem chance de dropar estes items ao morrer. Pode ser usado em mochilas por exemplo para determinar quais itens vem dentro da mochila quando a mochila spawnar. 
 	<font color="green">Conferir e ajustar conforme a economia de cada servidor.</font>
 
+***
+
  - **cfgundergroundtriggers.json**\
 	**Referencia**: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Underground_Areas_Configuration)
 	Arquivo responsável pelas triggers de áreas onde o ambiente tem que escurecer. 
 	<font color="green">Conferir e ajustar conforme a economia de cada servidor.</font>
 
+
+***
 
  - **init.c**\
 	**Referencia**: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Underground_Areas_Configuration)
