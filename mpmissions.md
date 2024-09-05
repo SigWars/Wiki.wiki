@@ -1,6 +1,7 @@
 
 
 
+
 [Home](https://github.com/SigWars/Wiki/wiki)\
 [Checklist Economia](https://github.com/SigWars/Wiki/wiki/Checklist-Economia)
 
@@ -147,7 +148,7 @@ override void StartingEquipSetup(PlayerBase player, bool clothesChosen)
     player.GetStatWater().Set(1200);  // SEDE INICIAL
 }
 ```
-
+***
 ## Arquivos do Expansion na missão que precisam ser revisados
 
 **Diretório Raiz:** mpmissions\nomedamissao\expansion\settings\
