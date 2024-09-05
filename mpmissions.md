@@ -47,31 +47,10 @@ Arquivos:
  - [ ] <font color="green">Configurar spawn de loots, quantidades, lifetime, min, max e count conforme a economia do servidor, lembrando que o parametro count é importante para continuar respawnando os itens.</font>
  - [ ] <font color="green">Remover todos os itens desnecessários conforme lista abaixo.</font>
 
-	
-|Item                    |Item                 |Item                     |
-|------------------------|---------------------|-------------------------|
-|DarkMotoHelmet_Lime     |MiniDress_PinkChecker|Flashlight               |
-|JumpsuitJacket_Red      |Land_Garage_Small    |ConstructionHelmet_Blue  |
-|MP5_Compensator         |MP5_RailHndgrd       |CamoNet                  |
-|BoonieHat_Orange        |MotoHelmet_Red       |MiniDress_BlueWithDots   |
-|Skirt_Blue              |Shirt_RedCheck       |FlatCap_BlackCheck       |
-|Breeches_Red            |Tripod               |Medium_Sleeves_Shirt_Blue|
-|Chemlight_Red           |Sweater_Gray         |SkateHelmet_Black        |
-|Bear_Pink               |MilitaryBeret_Red    |OrienteeringCompass      |
-|CanvasPantsMidi_Red     |Shirt_GreenCheck     |Broom                    |
-|Shirt_BlueCheckBright   |KitchenTimer         |TrackSuitPants_Red       |
-|Hoodie_Green            |Plague_Mask          |ChernarusSportShirt      |
-|PetushokHat_Yellow      |BaseballCap_Olive    |AlarmClock_Green         |
-|SlacksPants_LightGrey   |Sneakers_White       |DressShoes_Beige         |
-|Spotlight               |DirtBikeHelmet_Visor |MiniDress_BlueChecker    |
-|ThinFramesGlasses       |XmasLights           |HockeyMask               |
-|JumpsuitPants_Red       |Breeches_Pink        |Rag                      |
-|PortableGasLamp         |Shirt_WhiteCheck     |Sweater_Red              |
-|WaterproofBag_Yellow    |Hook                 |DenimJacket              |
-|HockeyHelmet_Red        |WorkingBoots_Yellow  |Shirt_BlueCheck          |
-|MedicalScrubsPants_Green|TelnyashkaShirt      |BoonieHat_Flecktran      |
-|Thermometer             |Button_Pin_Daisy     |Roadflare                |
-|Sheriff_Badge           |    MAPA       
+| Arquivo                  | Vanilla+	 | Fullmod	   | Referencia
+|--------------------------|-------------|-------------|-------------|
+| items_inuteis.xml| [Link](https://github.com/SigWars/Wiki/blob/main/items_inuteis.txt)     	 | [Link](https://github.com/SigWars/Wiki/blob/main/items_inuteis.txt)		   | 	|
+     
 
 # **Arquivos da Raiz da missão**
 ![enter image description here](https://media.discordapp.net/attachments/1126289985960681544/1281328553572569148/image.png?ex=66db51b5&is=66da0035&hm=2f935daec70902767e4600f7a22418e71fe03160f5dcb9a68f9af26287ec7cfc&=&format=webp&quality=lossless)
@@ -96,68 +75,9 @@ Arquivos:
 	Arquivo responsável pelo grupo de objetos que spawnam nos eventos como Train Crash, Comboios, Car crash etc, as posições são baseadas na posição do evento.
 	<font color="green">Conferir cada valor conforme tabela abaixo:</font>
 
-| Categoria               | Subcategoria              | Propriedade                            | Vanilla+                          | FullMod                         |
-|-------------------------|---------------------------|----------------------------------------|-----------------------------------|---------------------------------|
-| **GeneralData**         |                           | disableBaseDamage                      | true                              | true                            |
-|                         |                           | disableContainerDamage                 | true                              | true                            |
-|                         |                           | disableRespawnDialog                   | false                             | true                            |
-|                         |                           | disableRespawnInUnconsciousness        | true                              | true                            |
-| **PlayerData**          |                           | disablePersonalLight                   | false                             | false                           |
-|                         | **StaminaData**           | sprintStaminaModifierErc               | 0.37                              | 0.0                             |
-|                         |                           | sprintStaminaModifierCro               | 0.37                              | 0.0                             |
-|                         |                           | staminaWeightLimitThreshold            | 6000.0                            | 6000.0                          |
-|                         |                           | staminaMax                             | 100.0                             | 100.0                           |
-|                         |                           | staminaKgToStaminaPercentPenalty       | 0.0                               | 0.0                             |
-|                         |                           | staminaMinCap                          | 5.0                               | 5.0                             |
-|                         |                           | sprintSwimmingStaminaModifier          | 1.0                               | 0.0                             |
-|                         |                           | sprintLadderStaminaModifier            | 1.0                               | 0.0                             |
-|                         |                           | meleeStaminaModifier                   | 1.0                               | 1.0                             |
-|                         |                           | obstacleTraversalStaminaModifier       | 1.0                               | 1.0                             |
-|                         |                           | holdBreathStaminaModifier              | 1.0                               | 0.5                             |
-|                         | **ShockHandlingData**     | shockRefillSpeedConscious              | 5.5                               | 5.0                             |
-|                         |                           | shockRefillSpeedUnconscious            | 1.5                               | 1.5                             |
-|                         |                           | allowRefillSpeedModifier               | true                              | true                            |
-|                         | **MovementData**          | timeToStrafeJog                        | 0.1                               | 0.1                             |
-|                         |                           | rotationSpeedJog                       | 0.3                               | 0.3                             |
-|                         |                           | timeToSprint                           | 0.45                              | 0.45                            |
-|                         |                           | timeToStrafeSprint                     | 0.3                               | 0.3                             |
-|                         |                           | rotationSpeedSprint                    | 0.15                              | 0.15                            |
-|                         |                           | allowStaminaAffectInertia              | true                              | true                            |
-|                         | **DrowningData**          | staminaDepletionSpeed                  | 10.0                              | 10.0                            |
-|                         |                           | healthDepletionSpeed                   | 10.0                              | 10.0                            |
-|                         |                           | shockDepletionSpeed                    | 10.0                              | 10.0                            |
-| **WorldsData**          |                           | lightingConfig                         | 0                                 | 0                               |
-|                         |                           | objectSpawnersArr                      | []                                | []                              |
-|                         |                           | environmentMinTemps                    | [-3.0, -2.0, 0.0, 4.0, 9.0, ...]  | [14.0, 14.0, 14.0, 14.0, ...]   |
-|                         |                           | environmentMaxTemps                    | [3.0, 5.0, 7.0, 14.0, 19.0, ...]  | [22.0, 22.0, 22.0, 22.0, ...]   |
-|                         |                           | wetnessWeightModifiers                 | [1.0, 1.0, 1.33, 1.66, 2.0]       | [1.0, 1.0, 1.33, 1.66, 2.0]     |
-| **BaseBuildingData**    | **HologramData**          | disableIsCollidingBBoxCheck            | true                              | true                            |
-|                         |                           | disableIsCollidingPlayerCheck          | false                             | false                           |
-|                         |                           | disableIsClippingRoofCheck             | false                             | false                           |
-|                         |                           | disableIsBaseViableCheck               | false                             | false                           |
-|                         |                           | disableIsCollidingGPlotCheck           | false                             | false                           |
-|                         |                           | disableIsCollidingAngleCheck           | false                             | false                           |
-|                         |                           | disableIsPlacementPermittedCheck       | false                             | false                           |
-|                         |                           | disableHeightPlacementCheck            | false                             | false                           |
-|                         |                           | disableIsUnderwaterCheck               | false                             | false                           |
-|                         |                           | disableIsInTerrainCheck                | false                             | false                           |
-|                         |                           | disallowedTypesInUnderground           | ["FenceKit", "TerritoryFlagKit", ...] | ["FenceKit", "TerritoryFlagKit", ...] |
-|                         | **ConstructionData**      | disablePerformRoofCheck                | false                             | false                           |
-|                         |                           | disableIsCollidingCheck                | false                             | false                           |
-|                         |                           | disableDistanceCheck                   | false                             | false                           |
-| **UIData**              |                           | use3DMap                               | false                             | false                           |
-|                         | **HitIndicationData**     | hitDirectionOverrideEnabled            | false                             | false                           |
-|                         |                           | hitDirectionBehaviour                  | 1                                 | 1                               |
-|                         |                           | hitDirectionStyle                      | 0                                 | 0                               |
-|                         |                           | hitDirectionIndicatorColorStr          | "0xffbb0a1e"                      | "0xffbb0a1e"                    |
-|                         |                           | hitDirectionMaxDuration                | 2.0                               | 2.0                             |
-|                         |                           | hitDirectionBreakPointRelative         | 0.2                               | 0.2                             |
-|                         |                           | hitDirectionScatter                    | 10.0                              | 10.0                            |
-|                         |                           | hitIndicationPostProcessEnabled        | true                              | true                            |
-| **MapData**             |                           | ignoreMapOwnership                     | false                             | false                           |
-|                         |                           | ignoreNavItemsOwnership                | false                             | false                           |
-|                         |                           | displayPlayerPosition                  | false                             | false                           |
-|                         |                           | displayNavInfo                         | true                              | true                            |
+| Arquivo                  | Vanilla+	 | Fullmod	   | Referencia
+|--------------------------|-------------|-------------|-------------|
+| cfggameplay.json| [Link](https://github.com/SigWars/Wiki/blob/main/cfggameplay_plus.json)     	 | [Link](https://github.com/SigWars/Wiki/blob/main/cfggameplay_fullmod.json)		   | [Link](https://community.bistudio.com/wiki/DayZ:Gameplay_Settings)|
 
 
  - **cfgspawnabletypes.xml**\
