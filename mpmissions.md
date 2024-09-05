@@ -1,5 +1,6 @@
 
 
+
 [Home](https://github.com/SigWars/Wiki/wiki)\
 [Checklist Economia](https://github.com/SigWars/Wiki/wiki/Checklist-Economia)
 
@@ -234,3 +235,28 @@ override void StartingEquipSetup(PlayerBase player, bool clothesChosen)
     player.GetStatEnergy().Set(1200); // FOME INICIAL
     player.GetStatWater().Set(1200);  // SEDE INICIAL
 }
+```
+
+## Arquivos do Expansion na missão que precisam ser revisados
+
+Diretório Raiz: mpmissions\nomedamissao\expansion\settings\
+Esta pasta contem todas as configs específicas do expansion que ficam dentro da missão, porem nem todos os arquivos precisam ser revisados, somente os que vou citar aqui que são de extrema importância, explicando o porque de cada um deles, inclusive para evitar incompatibilidade com outros mods.
+
+
+Arquivo: BaseBuildingSettings.json
+O arquivo é responsável pelas configurações referentes a construção, e todos os parâmetros precisam ser revisados é de extrema importancia para funcionamento junto com sistema de Raid do OrigemZ.
+segue exemplo do padrão da configuração nos servidores OrigemZ.
+
+Arquivos de configs dos servidores:
+| Arquivo                  | Servidor    |
+|--------------------------|-------------|
+| BaseBuildingSettings     | Vanilla+    |
+| BaseBuildingSettings     | Fullmod     |
+
+
+
+
+
+
+
+
