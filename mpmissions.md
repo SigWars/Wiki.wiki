@@ -36,38 +36,9 @@ Arquivos:
 **Referencia**: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Central_Economy_Configuration) 
  <font color="green">Verificar todas os parametros conforme abaixo:</font>\
 
-|Variavel                   |Vanilla+|Fullmod|
-|---------------------------|--------|-------|
-|AnimalMaxCount             |50      |50     |
-|CleanupAvoidance           |100     |100    |
-|CleanupLifetimeDeadAnimal  |1200    |1200   |
-|CleanupLifetimeDeadInfected|330     |330    |
-|CleanupLifetimeDeadPlayer  |3600    |3600   |
-|CleanupLifetimeDefault     |45      |45     |
-|CleanupLifetimeLimit       |50      |50     |
-|CleanupLifetimeRuined      |330     |330    |
-|FlagRefreshFrequency       |72000   |72000  |
-|FlagRefreshMaxDuration     |432000  |432000 |
-|FoodDecay                  |1       |1      |
-|IdleModeCountdown          |60      |60     |
-|IdleModeStartup            |1       |1      |
-|InitialSpawn               |100     |100    |
-|LootDamageMax              |0.32    |0.32   |
-|LootDamageMin              |0.1     |0.1    |
-|LootProxyPlacement         |1       |1      |
-|LootSpawnAvoidance         |100     |100    |
-|RespawnAttempt             |2       |2      |
-|RespawnLimit               |20      |20     |
-|RespawnTypes               |12      |12     |
-|RestartSpawn               |0       |0      |
-|SpawnInitial               |1200    |1200   |
-|TimeHopping                |60      |60     |
-|TimeLogin                  |15      |15     |
-|TimeLogout                 |15      |15     |
-|TimePenalty                |20      |20     |
-|WorldWetTempUpdate         |1       |1      |
-|ZombieMaxCount             |100     |100    |
-|ZoneSpawnDist              |300     |300    |
+| Arquivo                  | Vanilla+	 | Fullmod	   | Referencia
+|--------------------------|-------------|-------------|-------------|
+| globals.xml| [Link](https://github.com/SigWars/Wiki/blob/main/db/globals_vanillaplus.xml)     	 | [Link](https://github.com/SigWars/Wiki/blob/main/db/global_fullmods.xml)		   | [Link](https://community.bistudio.com/wiki/DayZ:Central_Economy_Configuration)|
 
  - **messages.xml**\
  <font color="red">Não precisa de verificação.</font>
