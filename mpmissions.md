@@ -1,3 +1,4 @@
+
 [Home](https://github.com/SigWars/Wiki/wiki)\
 [Checklist Economia](https://github.com/SigWars/Wiki/wiki/Checklist-Economia)
 
@@ -20,17 +21,17 @@ Arquivos:
 
 ![enter image description here](https://media.discordapp.net/attachments/1126289985960681544/1281288926782423133/image.png?ex=66db2ccd&is=66d9db4d&hm=30e441a01fadcdbed66c19109cd2910cec8dedb96760c4f340f95044f44b7937&=&format=webp&quality=lossless)
 
- - **economy.xml**
+ - **economy.xml**\
  <font color="red">Não precisa de verificação.</font>
 
- - **events.xml**
+ - **events.xml**\
 	 <font color="green">Precisa verificar os eventos ativos, desativar os eventos que não serão usados e ativar somente os que serão usados.</font>
 	 
 	 
 	**Obs:** Este arquivo tem ligação direta com arquivo **cfgeventspawns.xml** sendo ele o responsável pelas posições onde estes eventos possivelmente irão spawnar. é importante lembrar que este arquivo tem seus próprios parâmetros, para isso segue o link [Economia Explicada](https://github.com/SigWars/DayzXboxConfigTutorial)
 
- - **globals.xml**
- <font color="green">Verificar todas os parametros conforme abaixo:</font>
+ - **globals.xml**\
+ <font color="green">Verificar todas os parametros conforme abaixo:</font>\
 Referencia: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Central_Economy_Configuration)
 
 |Variavel                   |Vanilla+|Fullmod|
@@ -66,11 +67,10 @@ Referencia: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Central_Econ
 |ZombieMaxCount             |100     |100    |
 |ZoneSpawnDist              |300     |300    |
 
- - **messages.xml**
+ - **messages.xml**\
  <font color="red">Não precisa de verificação.</font>
 
  - **types.xml**
-
  - [ ] <font color="green">Configurar spawn de loots, quantidades, lifetime, min, max e count conforme a economia do servidor, lembrando que o parametro count é importante para continuar respawnando os itens.</font>
  - [ ] <font color="green">Remover todos os itens desnecessários conforme lista abaixo.</font>
 
@@ -102,16 +102,84 @@ Referencia: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Central_Econ
 
 ![enter image description here](https://media.discordapp.net/attachments/1126289985960681544/1281328553572569148/image.png?ex=66db51b5&is=66da0035&hm=2f935daec70902767e4600f7a22418e71fe03160f5dcb9a68f9af26287ec7cfc&=&format=webp&quality=lossless)
 
- - **cfgeffectarea.json**
-	**Referencia**: [Bohemia](https://community.bistudio.com/wiki/DayZ:Contaminated_Areas_Configuration)
+ - **cfgeffectarea.json**\
+	**Referencia**: [Bohemia](https://community.bistudio.com/wiki/DayZ:Contaminated_Areas_Configuration)\
 	Arquivo responsável pelas zonas toxicas do servidor.
 	<font color="green">Verificar Raio e localização.</font>
 
- - **cfgeventgroups.xml**
-	**Referencia**: Bohemia não documentou "Tem que adivinhar"
+ - **cfgeventgroups.xml**\
+	**Referencia**: Bohemia não documentou "Tem que adivinhar"\
 	Arquivo responsável pelo grupo de objetos que spawnam nos eventos como Train Crash, Comboios, Car crash etc, as posições são baseadas na posição do evento.
 	<font color="red">Não precisa de verificação a menos que seja criado um evento customizado.</font>
 		
+ - **cfggameplay.json**\
+	**Referencia**: [Bohemia](https://community.bistudio.com/wiki/DayZ:Gameplay_Settings)
+	Arquivo responsável pelo grupo de objetos que spawnam nos eventos como Train Crash, Comboios, Car crash etc, as posições são baseadas na posição do evento.
+	<font color="green">Conferir cada valor conforme tabela abaixo:</font>
 
 
-	
+| Categoria               | Subcategoria              | Propriedade                            | Vanilla+                             | FullMod                      |
+|-------------------------|---------------------------|----------------------------------------|------------------------------------|------------------------------------|
+| GeneralData             |                           | disableBaseDamage                      | true                               | true                               |
+|                         |                           | disableContainerDamage                 | true                               | true                               |
+|                         |                           | disableRespawnDialog                   | false                              | true                               |
+|                         |                           | disableRespawnInUnconsciousness        | true                               | true                               |
+| PlayerData              |                           | disablePersonalLight                   | false                              | false                              |
+|                         | StaminaData               | sprintStaminaModifierErc               | 0.37                               | 0.0                                |
+|                         |                           | sprintStaminaModifierCro               | 0.37                               | 0.0                                |
+|                         |                           | staminaWeightLimitThreshold            | 6000.0                             | 6000.0                             |
+|                         |                           | staminaMax                             | 100.0                              | 100.0                              |
+|                         |                           | staminaKgToStaminaPercentPenalty       | 0.0                                | 0.0                                |
+|                         |                           | staminaMinCap                          | 5.0                                | 5.0                                |
+|                         |                           | sprintSwimmingStaminaModifier          | 1.0                                | 0.0                                |
+|                         |                           | sprintLadderStaminaModifier            | 1.0                                | 0.0                                |
+|                         |                           | meleeStaminaModifier                   | 1.0                                | 1.0                                |
+|                         |                           | obstacleTraversalStaminaModifier       | 1.0                                | 1.0                                |
+|                         |                           | holdBreathStaminaModifier              | 1.0                                | 0.5                                |
+|                         | ShockHandlingData         | shockRefillSpeedConscious              | 5.5                                | 5.0                                |
+|                         |                           | shockRefillSpeedUnconscious            | 1.5                                | 1.5                                |
+|                         |                           | allowRefillSpeedModifier               | true                               | true                               |
+|                         | MovementData              | timeToStrafeJog                        | 0.1                                | 0.1                                |
+|                         |                           | rotationSpeedJog                       | 0.3                                | 0.3                                |
+|                         |                           | timeToSprint                           | 0.45                               | 0.45                               |
+|                         |                           | timeToStrafeSprint                     | 0.3                                | 0.3                                |
+|                         |                           | rotationSpeedSprint                    | 0.15                               | 0.15                               |
+|                         |                           | allowStaminaAffectInertia              | true                               | true                               |
+|                         | DrowningData              | staminaDepletionSpeed                  | 10.0                               | 10.0                               |
+|                         |                           | healthDepletionSpeed                   | 10.0                               | 10.0                               |
+|                         |                           | shockDepletionSpeed                    | 10.0                               | 10.0                               |
+| WorldsData              |                           | lightingConfig                         | 0                                  | 0                                  |
+|                         |                           | objectSpawnersArr                      | []                                 | []                                 |
+|                         |                           | environmentMinTemps                    | [-3.0, -2.0, 0.0, 4.0, 9.0, ...]   | [14.0, 14.0, 14.0, 14.0, ...]      |
+|                         |                           | environmentMaxTemps                    | [3.0, 5.0, 7.0, 14.0, 19.0, ...]   | [22.0, 22.0, 22.0, 22.0, ...]      |
+|                         |                           | wetnessWeightModifiers                 | [1.0, 1.0, 1.33, 1.66, 2.0]        | [1.0, 1.0, 1.33, 1.66, 2.0]        |
+| BaseBuildingData        | HologramData              | disableIsCollidingBBoxCheck            | true                               | true                               |
+|                         |                           | disableIsCollidingPlayerCheck          | false                              | false                              |
+|                         |                           | disableIsClippingRoofCheck             | false                              | false                              |
+|                         |                           | disableIsBaseViableCheck               | false                              | false                              |
+|                         |                           | disableIsCollidingGPlotCheck           | false                              | false                              |
+|                         |                           | disableIsCollidingAngleCheck           | false                              | false                              |
+|                         |                           | disableIsPlacementPermittedCheck       | false                              | false                              |
+|                         |                           | disableHeightPlacementCheck            | false                              | false                              |
+|                         |                           | disableIsUnderwaterCheck               | false                              | false                              |
+|                         |                           | disableIsInTerrainCheck                | false                              | false                              |
+|                         |                           | disallowedTypesInUnderground           | ["FenceKit", "TerritoryFlagKit", ...] | ["FenceKit", "TerritoryFlagKit", ...] |
+|                         | ConstructionData          | disablePerformRoofCheck                | false                              | false                              |
+|                         |                           | disableIsCollidingCheck                | false                              | false                              |
+|                         |                           | disableDistanceCheck                   | false                              | false                              |
+| UIData                  |                           | use3DMap                               | false                              | false                              |
+|                         | HitIndicationData         | hitDirectionOverrideEnabled            | false                              | false                              |
+|                         |                           | hitDirectionBehaviour                  | 1                                  | 1                                  |
+|                         |                           | hitDirectionStyle                      | 0                                  | 0                                  |
+|                         |                           | hitDirectionIndicatorColorStr          | "0xffbb0a1e"                       | "0xffbb0a1e"                       |
+|                         |                           | hitDirectionMaxDuration                | 2.0                                | 2.0                                |
+|                         |                           | hitDirectionBreakPointRelative         | 0.2                                | 0.2                                |
+|                         |                           | hitDirectionScatter                    | 10.0                               | 10.0                               |
+|                         |                           | hitIndicationPostProcessEnabled        | true                               | true                               |
+| MapData                 |                           | ignoreMapOwnership                     | false                              | false                              |
+|                         |                           | ignoreNavItemsOwnership                | false                              | false                              |
+|                         |                           | displayPlayerPosition                  | false                              | false                              |
+|                         |                           | displayNavInfo                         | true                               | true                               |
+
+
+
