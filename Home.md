@@ -18,3 +18,6 @@ OrigemZStore
 ## Compatibilidade
 
 Todos os mods são projetados para ter compatibilidade com qualquer outro mod com excessão do mod de raid que obrigatóriamente requer o expansiongroups, maps e territory
+
+# Paginas:
+https://github.com/SigWars/Wiki/wiki/Checklist-Economia
