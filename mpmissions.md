@@ -1,4 +1,5 @@
 
+
 [Home](https://github.com/SigWars/Wiki/wiki)\
 [Checklist Economia](https://github.com/SigWars/Wiki/wiki/Checklist-Economia)
 
@@ -181,5 +182,17 @@ Referencia: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Central_Econ
 |                         |                           | displayPlayerPosition                  | false                              | false                              |
 |                         |                           | displayNavInfo                         | true                               | true                               |
 
+ - **cfgspawnabletypes.xml**\
+	**Referencia**: Bohemia não documentou "Tem que adivinhar"\
+	Arquivo responsável pelos items que vem atachados nos items da type.xml assim que spawnam
+	<font color="green">Conferir e ajustar conforme a economia de cada servidor.</font>
 
+ - **cfgrandompresets.xml**\
+	**Referencia**: Bohemia não documentou "Tem que adivinhar"\
+	Arquivo responsável por presset's de loots que podem ser usados na cfgspawnabletypes.xml para definir um bloco de itens que será spawnado dentro de algum item Ex: se vc colocar um dos pressets definidos na cfgrandompresets.xml em um item da cfgspawnabletypes.xml como por exemplo em um zumbi, este zumbi tem chance de dropar estes items ao morrer. Pode ser usado em mochilas por exemplo para determinar quais itens vem dentro da mochila quando a mochila spawnar. 
+	<font color="green">Conferir e ajustar conforme a economia de cada servidor.</font>
 
+ - **cfgundergroundtriggers.json**\
+	**Referencia**: Bohemia não documentou "Tem que adivinhar"\
+	Arquivo responsável pelos items que vem atachados nos items da type.xml assim que spawnam
+	<font color="green">Conferir e ajustar conforme a economia de cada servidor.</font>
