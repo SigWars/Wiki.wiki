@@ -1,1 +1,1 @@
-[Missão](https://github.com/SigWars/Wiki/wiki/serverfolder%5Cmpmissions)
+[Checklist arquivos da Missão](https://github.com/SigWars/Wiki/wiki/serverfolder%5Cmpmissions)
