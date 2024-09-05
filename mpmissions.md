@@ -32,10 +32,8 @@ Arquivos:
 	**Obs:** Este arquivo tem ligação direta com arquivo **cfgeventspawns.xml** sendo ele o responsável pelas posições onde estes eventos possivelmente irão spawnar. é importante lembrar que este arquivo tem seus próprios parâmetros, para isso segue o link [Economia Explicada](https://github.com/SigWars/DayzXboxConfigTutorial)
 
  - **globals.xml**\
- - **Referencia**: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Central_Economy_Configuration) 
- - Documentação no link de Referencia.
+**Referencia**: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Central_Economy_Configuration) 
  <font color="green">Verificar todas os parametros conforme abaixo:</font>\
-Referencia: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Central_Economy_Configuration)
 
 |Variavel                   |Vanilla+|Fullmod|
 |---------------------------|--------|-------|
@@ -103,17 +101,18 @@ Referencia: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Central_Econ
 |Thermometer             |Button_Pin_Daisy     |Roadflare                |
 |Sheriff_Badge           |    MAPA       
 
+# **Arquivos da Raiz da missão**
 ![enter image description here](https://media.discordapp.net/attachments/1126289985960681544/1281328553572569148/image.png?ex=66db51b5&is=66da0035&hm=2f935daec70902767e4600f7a22418e71fe03160f5dcb9a68f9af26287ec7cfc&=&format=webp&quality=lossless)
 
  - **cfgeffectarea.json**\
 	**Referencia**: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Contaminated_Areas_Configuration)\
 	Arquivo responsável pelas zonas toxicas do servidor.
 	<font color="green">Verificar Raio e localização.</font>
- - 
+
  - **cfgeconomycore.xml**\
-	**Referencia**: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Central_Economy_Configuration)
-	Arquivo responsável pela organização de pastas da missão e outras configurações.
-	<font color="green"Precisa ser configrado para cada servidor, principalmente servidores modados.</font>
+	**Referencia**: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Central_Economy_Configuration)\
+	Arquivo responsável pela organização de pastas da missão e outras configurações.\
+	<font color="green">Precisa ser configurado para cada servidor, principalmente servidores modados.</font>
 
  - **cfgeventgroups.xml**\
 	**Referencia**: Bohemia não documentou "Tem que adivinhar"\
@@ -191,7 +190,7 @@ Referencia: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Central_Econ
 
  - **cfgspawnabletypes.xml**\
 	**Referencia**: Bohemia não documentou "Tem que adivinhar"\
-	Arquivo responsável pelos items que vem atachados nos items da type.xml assim que spawnam
+	Arquivo responsável pelos items que vem atachados nos items da type.xml assim que spawnam\
 	<font color="green">Conferir e ajustar conforme a economia de cada servidor.</font>
 
  - **cfgrandompresets.xml**\
