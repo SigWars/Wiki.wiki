@@ -1,5 +1,5 @@
 [Home](https://github.com/SigWars/Wiki/wiki)\
-[Checklist](https://github.com/SigWars/Wiki/wiki)
+[Checklist Economia](https://github.com/SigWars/Wiki/wiki/Checklist-Economia)
 
 ## Links Iportantes
 - [Economia Explicada](https://github.com/SigWars/DayzXboxConfigTutorial)
