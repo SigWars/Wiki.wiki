@@ -1,0 +1,1 @@
+![](https://media.discordapp.net/attachments/1101582246651101354/1101582612625104956/Origem_logo_150.png?ex=66daa781&is=66d95601&hm=fa97aa878cdbda2ab5b950c9a8478b383c2ad1aa347f03baa49847b83607b712&=&format=webp&quality=lossless)
