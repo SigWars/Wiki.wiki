@@ -32,6 +32,8 @@ Arquivos:
 	**Obs:** Este arquivo tem ligação direta com arquivo **cfgeventspawns.xml** sendo ele o responsável pelas posições onde estes eventos possivelmente irão spawnar. é importante lembrar que este arquivo tem seus próprios parâmetros, para isso segue o link [Economia Explicada](https://github.com/SigWars/DayzXboxConfigTutorial)
 
  - **globals.xml**\
+ - **Referencia**: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Central_Economy_Configuration) 
+ - Documentação no link de Referencia.
  <font color="green">Verificar todas os parametros conforme abaixo:</font>\
 Referencia: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Central_Economy_Configuration)
 
@@ -104,9 +106,14 @@ Referencia: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Central_Econ
 ![enter image description here](https://media.discordapp.net/attachments/1126289985960681544/1281328553572569148/image.png?ex=66db51b5&is=66da0035&hm=2f935daec70902767e4600f7a22418e71fe03160f5dcb9a68f9af26287ec7cfc&=&format=webp&quality=lossless)
 
  - **cfgeffectarea.json**\
-	**Referencia**: [Bohemia](https://community.bistudio.com/wiki/DayZ:Contaminated_Areas_Configuration)\
+	**Referencia**: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Contaminated_Areas_Configuration)\
 	Arquivo responsável pelas zonas toxicas do servidor.
 	<font color="green">Verificar Raio e localização.</font>
+ - 
+ - **cfgeconomycore.xml**\
+	**Referencia**: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Central_Economy_Configuration)
+	Arquivo responsável pela organização de pastas da missão e outras configurações.
+	<font color="green"Precisa ser configrado para cada servidor, principalmente servidores modados.</font>
 
  - **cfgeventgroups.xml**\
 	**Referencia**: Bohemia não documentou "Tem que adivinhar"\
@@ -114,7 +121,7 @@ Referencia: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Central_Econ
 	<font color="red">Não precisa de verificação a menos que seja criado um evento customizado.</font>
 		
  - **cfggameplay.json**\
-	**Referencia**: [Bohemia](https://community.bistudio.com/wiki/DayZ:Gameplay_Settings)
+	**Referencia**: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Gameplay_Settings)
 	Arquivo responsável pelo grupo de objetos que spawnam nos eventos como Train Crash, Comboios, Car crash etc, as posições são baseadas na posição do evento.
 	<font color="green">Conferir cada valor conforme tabela abaixo:</font>
 
@@ -193,6 +200,38 @@ Referencia: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Central_Econ
 	<font color="green">Conferir e ajustar conforme a economia de cada servidor.</font>
 
  - **cfgundergroundtriggers.json**\
-	**Referencia**: Bohemia não documentou "Tem que adivinhar"\
-	Arquivo responsável pelos items que vem atachados nos items da type.xml assim que spawnam
+	**Referencia**: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Underground_Areas_Configuration)
+	Arquivo responsável pelas triggers de áreas onde o ambiente tem que escurecer. 
 	<font color="green">Conferir e ajustar conforme a economia de cada servidor.</font>
+
+
+ - **init.c**\
+	**Referencia**: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Underground_Areas_Configuration)
+	Arquivo obrigatório da missão onde é possivel dar override em algumas funções do servidor e do cliente.
+	Nos servidores OrigemZ, usamos para modificar roupas e o quanto de comida, bebida o personagem nasce, além de setar a roupa inicial ao respawnar.  após a versão 1.24 você pode fazer isso criando arquivos de presset e adicionando o caminho na cfggameplay.json conforme esta [documentação](https://community.bistudio.com/wiki/DayZ:Spawning_Gear_Configuration)
+	
+	<font color="green">Sobrescrever a função 'StartingEquipSetup' conforme abaixo garante que o personagem respawne com a camisa do OrigemZ além de setar a agua e a comida em 1200. Esta config é padrão dos servidores vanilla+ </font>
+```csharp
+override void StartingEquipSetup(PlayerBase player, bool clothesChosen)
+{   
+    player.ClearInventory();          // LIMPAR INVENTÁRIO INICIAL
+    
+    // ROUPAS
+    string PantstArray[] = {"Jeans_Black", "JumpsuitPants_Green", "JumpsuitPants_Grey"};
+    string ShoesArray[] = {"AthleticShoes_Black", "AthleticShoes_Grey", "AthleticShoes_Green", "AthleticShoes_Brown"};       
+    player.GetInventory().CreateInInventory("OZ_Tshirt_Black");
+    player.GetInventory().CreateInInventory(PantstArray[Math.RandomInt(0, 3)]);
+    player.GetInventory().CreateInInventory(ShoesArray[Math.RandomInt(0, 4)]);
+    
+    // ITEMS
+    string ChemlightArray[] = {"Chemlight_White", "Chemlight_Yellow", "Chemlight_Green", "Chemlight_Red"};
+    string FoodArray[] = {"TacticalBaconCan_Opened", "BakedBeansCan_Opened", "Pear", "Plum", "Banana", "Orange", "Apple"};       
+    string DrinkArray[] = {"SodaCan_Cola", "SodaCan_Pipsi", "SodaCan_Spite", "SodaCan_Kvass", "SodaCan_Fronta"};           
+    player.GetInventory().CreateInInventory("SteakKnife");
+    player.GetInventory().CreateInInventory("BandageDressing");                
+    player.GetInventory().CreateInInventory(FoodArray[Math.RandomInt(0, 7)]);
+    player.GetInventory().CreateInInventory(DrinkArray[Math.RandomInt(0, 5)]);
+    
+    player.GetStatEnergy().Set(1200); // FOME INICIAL
+    player.GetStatWater().Set(1200);  // SEDE INICIAL
+}
