@@ -21,15 +21,16 @@ Arquivos:
 ![enter image description here](https://media.discordapp.net/attachments/1126289985960681544/1281288926782423133/image.png?ex=66db2ccd&is=66d9db4d&hm=30e441a01fadcdbed66c19109cd2910cec8dedb96760c4f340f95044f44b7937&=&format=webp&quality=lossless)
 
  - **economy.xml**
- Não tem necessidade de verificação
+ <font color="red">Não precisa de verificação.</font>
 
  - **events.xml**
-	 Precisa verificar os eventos ativos, desativar os eventos que não serão usados e ativar somente os que serão usados.
+	 <font color="green">Precisa verificar os eventos ativos, desativar os eventos que não serão usados e ativar somente os que serão usados.</font>
+	 
 	 
 	**Obs:** Este arquivo tem ligação direta com arquivo **cfgeventspawns.xml** sendo ele o responsável pelas posições onde estes eventos possivelmente irão spawnar. é importante lembrar que este arquivo tem seus próprios parâmetros, para isso segue o link [Economia Explicada](https://github.com/SigWars/DayzXboxConfigTutorial)
 
  - **globals.xml**
-	Verificar todas os parametros conforme abaixo:
+ <font color="green">Verificar todas os parametros conforme abaixo:</font>
 Referencia: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Central_Economy_Configuration)
 
 |Variavel                   |Vanilla+|Fullmod|
@@ -66,11 +67,12 @@ Referencia: [Bohemia Link](https://community.bistudio.com/wiki/DayZ:Central_Econ
 |ZoneSpawnDist              |300     |300    |
 
  - **messages.xml**
-Não é necessário nenhuma alteração no arquivo.
+ <font color="red">Não precisa de verificação.</font>
 
  - **types.xml**
- - [ ] Configurar spawn de loots, quantidades, lifetime, min, max e count conforme a economia do servidor, lembrando que o parametro count é importante para continuar respawnando os itens.
- - [ ] Remover todos os itens desnecessários conforme lista abaixo.
+
+ - [ ] <font color="green">Configurar spawn de loots, quantidades, lifetime, min, max e count conforme a economia do servidor, lembrando que o parametro count é importante para continuar respawnando os itens.</font>
+ - [ ] <font color="green">Remover todos os itens desnecessários conforme lista abaixo.</font>
 
 	
 |Item                    |Item                 |Item                     |
@@ -97,3 +99,19 @@ Não é necessário nenhuma alteração no arquivo.
 |MedicalScrubsPants_Green|TelnyashkaShirt      |BoonieHat_Flecktran      |
 |Thermometer             |Button_Pin_Daisy     |Roadflare                |
 |Sheriff_Badge           |    MAPA       
+
+![enter image description here](https://media.discordapp.net/attachments/1126289985960681544/1281328553572569148/image.png?ex=66db51b5&is=66da0035&hm=2f935daec70902767e4600f7a22418e71fe03160f5dcb9a68f9af26287ec7cfc&=&format=webp&quality=lossless)
+
+ - **cfgeffectarea.json**
+	**Referencia**: [Bohemia](https://community.bistudio.com/wiki/DayZ:Contaminated_Areas_Configuration)
+	Arquivo responsável pelas zonas toxicas do servidor.
+	<font color="green">Verificar Raio e localização.</font>
+
+ - **cfgeventgroups.xml**
+	**Referencia**: Bohemia não documentou "Tem que adivinhar"
+	Arquivo responsável pelo grupo de objetos que spawnam nos eventos como Train Crash, Comboios, Car crash etc, as posições são baseadas na posição do evento.
+	<font color="red">Não precisa de verificação a menos que seja criado um evento customizado.</font>
+		
+
+
+	
