@@ -1,3 +1,4 @@
+[Home](https://github.com/SigWars/Wiki/wiki)
 ## Links Iportantes
 - [Economia Explicada](https://github.com/SigWars/DayzXboxConfigTutorial)
 
