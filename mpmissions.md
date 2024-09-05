@@ -248,7 +248,7 @@ O arquivo é responsável pelas configurações referentes a construção, e tod
 		Arquivos de configs dos servidores OrigemZ:
 | Arquivo                  | Vanilla+	 | Fullmod	   | Referencia
 |--------------------------|-------------|-------------|-------------|
-| BaseBuildingSettings     | [Link](expansion/settings/BaseBuildingSettings_Vanilla.json)     		 | [Link](expansion/settings/BaseBuildingSettings_FullMod.json)| [Link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-BaseBuildingSettings)
+| BaseBuildingSettings     | [Link](https://github.com/SigWars/Wiki/blob/main/expansion/settings/BaseBuildingSettings_Vanilla.json)     	 | [Link](https://github.com/SigWars/Wiki/blob/main/expansion/settings/BaseBuildingSettings_FullMod.json)		   | [Link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-BaseBuildingSettings)
 
 
 
