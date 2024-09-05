@@ -239,22 +239,13 @@ override void StartingEquipSetup(PlayerBase player, bool clothesChosen)
 
 ## Arquivos do Expansion na missão que precisam ser revisados
 
-Diretório Raiz: mpmissions\nomedamissao\expansion\settings\
+**Diretório Raiz:** mpmissions\nomedamissao\expansion\settings\
 Esta pasta contem todas as configs específicas do expansion que ficam dentro da missão, porem nem todos os arquivos precisam ser revisados, somente os que vou citar aqui que são de extrema importância, explicando o porque de cada um deles, inclusive para evitar incompatibilidade com outros mods.
 
  - **Arquivo:** BaseBuildingSettings.json
 O arquivo é responsável pelas configurações referentes a construção, e todos os parâmetros precisam ser revisados é de extrema importância para funcionamento junto com sistema de Raid do OrigemZ.
 
-		Arquivos de configs dos servidores OrigemZ:
+ **Arquivos de configuração dos servidores OrigemZ:**
 | Arquivo                  | Vanilla+	 | Fullmod	   | Referencia
 |--------------------------|-------------|-------------|-------------|
-| BaseBuildingSettings     | [Link](https://github.com/SigWars/Wiki/blob/main/expansion/settings/BaseBuildingSettings_Vanilla.json)     	 | [Link](https://github.com/SigWars/Wiki/blob/main/expansion/settings/BaseBuildingSettings_FullMod.json)		   | [Link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-BaseBuildingSettings)
-
-
-
-
-
-
-
-
-
+| BaseBuildingSettings     | [Link](https://github.com/SigWars/Wiki/blob/main/expansion/settings/BaseBuildingSettings_Vanilla.json)     	 | [Link](https://github.com/SigWars/Wiki/blob/main/expansion/settings/BaseBuildingSettings_FullMod.json)		   | [Link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-BaseBuildingSettings)|
