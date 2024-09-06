@@ -161,3 +161,5 @@ O arquivo é responsável pelas configurações referentes a construção, e tod
 | Arquivo                  | Vanilla+	 | Fullmod	   | Referencia
 |--------------------------|-------------|-------------|-------------|
 | BaseBuildingSettings     | [Link](https://github.com/SigWars/Wiki/blob/main/expansion/settings/BaseBuildingSettings_Vanilla.json)     	 | [Link](https://github.com/SigWars/Wiki/blob/main/expansion/settings/BaseBuildingSettings_FullMod.json)		   | [Link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-BaseBuildingSettings)|
+
+[Link com a documentação completa do Expansion](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings)
